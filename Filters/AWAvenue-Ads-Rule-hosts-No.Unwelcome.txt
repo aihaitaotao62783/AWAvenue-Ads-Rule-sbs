@@ -1,9 +1,9 @@
 !Title: AWAvenue Ads Rule (No.Unwelcome)
 !--------------------------------------
-!Total lines: 1724
-!Version: 1.7.8-release
-!Update time: 2026-09-21 21:56:59 UTC+8
-!Update content: 新增拦截哔咔漫画广告接口与展示页域名2条，fix #204，感谢@0xLac
+!Total lines: 1760
+!Version: 1.7.9-release
+!Update time: 2026-12-02 11:21:54 UTC+8
+!Update content: 移除误杀抖音图片的字节通用图片CDN域名p3-tt.byteimg.com fix #222，感谢@ashanzzz
 
 !Homepage: https://github.com/TG-Twilight/AWAvenue-Ads-Rule
 !License: https://github.com/TG-Twilight/AWAvenue-Ads-Rule/blob/main/LICENSE
@@ -35,6 +35,10 @@
 :: ad-api.4pyun.com
 0.0.0.0 ad-cdn.qingting.fm
 :: ad-cdn.qingting.fm
+0.0.0.0 ad-cmp.hismarttv.com
+:: ad-cmp.hismarttv.com
+0.0.0.0 ad-download.hismarttv.com
+:: ad-download.hismarttv.com
 0.0.0.0 ad-files.4pyun.com
 :: ad-files.4pyun.com
 0.0.0.0 ad-scope.com
@@ -173,28 +177,26 @@
 :: adreq.vivo.com.cn
 0.0.0.0 ads-api-o.api.leiniao.com
 :: ads-api-o.api.leiniao.com
-0.0.0.0 ads-api.tiktok.com
-:: ads-api.tiktok.com
 0.0.0.0 ads-api.twitter.com
 :: ads-api.twitter.com
 0.0.0.0 ads-img-al.xhscdn.com
 :: ads-img-al.xhscdn.com
+0.0.0.0 ads-img-bak.xhscdn.com
+:: ads-img-bak.xhscdn.com
 0.0.0.0 ads-img-qc.xhscdn.com
 :: ads-img-qc.xhscdn.com
-0.0.0.0 ads-jp.tiktok.com
-:: ads-jp.tiktok.com
 0.0.0.0 ads-marketing-vivofs.vivo.com.cn
 :: ads-marketing-vivofs.vivo.com.cn
 0.0.0.0 ads-sdk-api.ranfenghd.com
 :: ads-sdk-api.ranfenghd.com
-0.0.0.0 ads-sg.tiktok.com
-:: ads-sg.tiktok.com
 0.0.0.0 ads-shopping.shouqianba.com
 :: ads-shopping.shouqianba.com
 0.0.0.0 ads-video-al.xhscdn.com
 :: ads-video-al.xhscdn.com
 0.0.0.0 ads-video-qc.xhscdn.com
 :: ads-video-qc.xhscdn.com
+0.0.0.0 ads-vp5.xhscdn.com
+:: ads-vp5.xhscdn.com
 0.0.0.0 ads.95516.com
 :: ads.95516.com
 0.0.0.0 ads.adfunlink.com
@@ -229,8 +231,6 @@
 :: ads.servebom.com
 0.0.0.0 ads.service.kugou.com
 :: ads.service.kugou.com
-0.0.0.0 ads.tiktok.com
-:: ads.tiktok.com
 0.0.0.0 ads.v3mh.com
 :: ads.v3mh.com
 0.0.0.0 ads.youtube.com
@@ -303,8 +303,6 @@
 :: adsmoloco.com
 0.0.0.0 adsp.xunlei.com
 :: adsp.xunlei.com
-0.0.0.0 adspecs.yahoo.com
-:: adspecs.yahoo.com
 0.0.0.0 adstat.izuiyou.com
 :: adstat.izuiyou.com
 0.0.0.0 adstats.tencentmusic.com
@@ -319,12 +317,8 @@
 :: adstrategy.biz.weibo.com
 0.0.0.0 adstudio-assets.scdn.co
 :: adstudio-assets.scdn.co
-0.0.0.0 adstudio.spotify.com
-:: adstudio.spotify.com
 0.0.0.0 adtago.s3.amazonaws.com
 :: adtago.s3.amazonaws.com
-0.0.0.0 adtech.yahooinc.com
-:: adtech.yahooinc.com
 0.0.0.0 adtrack.quark.cn
 :: adtrack.quark.cn
 0.0.0.0 adtracker.adfunlink.com
@@ -339,18 +333,6 @@
 :: adv.sec.intl.miui.com
 0.0.0.0 adv.sec.miui.com
 :: adv.sec.miui.com
-0.0.0.0 advertising-api-eu.amazon.com
-:: advertising-api-eu.amazon.com
-0.0.0.0 advertising-api-fe.amazon.com
-:: advertising-api-fe.amazon.com
-0.0.0.0 advertising-api.amazon.com
-:: advertising-api.amazon.com
-0.0.0.0 advertising.apple.com
-:: advertising.apple.com
-0.0.0.0 advertising.yahoo.com
-:: advertising.yahoo.com
-0.0.0.0 advertising.yandex.ru
-:: advertising.yandex.ru
 0.0.0.0 advice-ads.s3.amazonaws.com
 :: advice-ads.s3.amazonaws.com
 0.0.0.0 adview.cn
@@ -383,6 +365,8 @@
 :: adx.ads.oppomobile.com
 0.0.0.0 adx.adwangmai.com
 :: adx.adwangmai.com
+0.0.0.0 adx.anythinktech.com
+:: adx.anythinktech.com
 0.0.0.0 adx.appsdk.com.cn
 :: adx.appsdk.com.cn
 0.0.0.0 adx.sogaha.cn
@@ -415,6 +399,8 @@
 :: alicoccdnct-xn.inter.71edge.com
 0.0.0.0 alog.umeng.com
 :: alog.umeng.com
+0.0.0.0 alogsus.umeng.com
+:: alogsus.umeng.com
 0.0.0.0 alogus.umeng.com
 :: alogus.umeng.com
 0.0.0.0 als.baidu.com
@@ -449,6 +435,8 @@
 :: analyticsengine.s3.amazonaws.com
 0.0.0.0 analyze.lemurbrowser.com
 :: analyze.lemurbrowser.com
+0.0.0.0 android.bugly.qq.com
+:: android.bugly.qq.com
 0.0.0.0 andrqd.play.aiseet.atianqi.com
 :: andrqd.play.aiseet.atianqi.com
 0.0.0.0 ap.dongdianqiu.com
@@ -515,6 +503,8 @@
 :: api5-normal-quic-lf.ixigua.com
 0.0.0.0 apiyd.my91app.com
 :: apiyd.my91app.com
+0.0.0.0 apmplus.volces.com
+:: apmplus.volces.com
 0.0.0.0 app-measurement.com
 :: app-measurement.com
 0.0.0.0 applog-perf.uc.cn
@@ -567,8 +557,8 @@
 :: bgg.baidu.com
 0.0.0.0 bianxian.com
 :: bianxian.com
-0.0.0.0 bingads.microsoft.com
-:: bingads.microsoft.com
+0.0.0.0 bid.shanghailingye.cn
+:: bid.shanghailingye.cn
 0.0.0.0 biz.weibo.com
 :: biz.weibo.com
 0.0.0.0 bj-td-menta-01-callback.advlion.com
@@ -577,6 +567,8 @@
 :: bj.ad.track.66mobi.com
 0.0.0.0 books-analytics-events.apple.com
 :: books-analytics-events.apple.com
+0.0.0.0 boost-cmp.hismarttv.com
+:: boost-cmp.hismarttv.com
 0.0.0.0 bootpreload.uve.weibo.com
 :: bootpreload.uve.weibo.com
 0.0.0.0 brandadsstatic.vivo.com.cn
@@ -645,12 +637,20 @@
 :: click.oneplus.cn
 0.0.0.0 click4.chinaliftoff.io
 :: click4.chinaliftoff.io
+0.0.0.0 client-upload.cn-shanghai.log.aliyuncs.com
+:: client-upload.cn-shanghai.log.aliyuncs.com
 0.0.0.0 clog.miguvideo.com
 :: clog.miguvideo.com
 0.0.0.0 cloooud.com
 :: cloooud.com
+0.0.0.0 cn-api-sec.anythinktech.com
+:: cn-api-sec.anythinktech.com
 0.0.0.0 cn-api.anythinktech.com
 :: cn-api.anythinktech.com
+0.0.0.0 cn-da.anythinktech.com
+:: cn-da.anythinktech.com
+0.0.0.0 cn-tk.anythinktech.com
+:: cn-tk.anythinktech.com
 0.0.0.0 cnlogs.umeng.com
 :: cnlogs.umeng.com
 0.0.0.0 cnlogs.umengcloud.com
@@ -679,14 +679,14 @@
 :: crash2.zhihu.com
 0.0.0.0 crashlyticsreports-pa.googleapis.com
 :: crashlyticsreports-pa.googleapis.com
-0.0.0.0 csjplatform.com
-:: csjplatform.com
 0.0.0.0 d.applovin.com
 :: d.applovin.com
 0.0.0.0 d.applvn.com
 :: d.applvn.com
 0.0.0.0 da.anythinktech.com
 :: da.anythinktech.com
+0.0.0.0 da.statisticslinks.com
+:: da.statisticslinks.com
 0.0.0.0 data-sdk-uuid-log.d.meituan.net
 :: data-sdk-uuid-log.d.meituan.net
 0.0.0.0 data.ads.oppomobile.com
@@ -721,6 +721,8 @@
 :: dsp.fcbox.com
 0.0.0.0 dsplog-adnet.vivo.com.cn
 :: dsplog-adnet.vivo.com.cn
+0.0.0.0 du-app.cn-hangzhou.log.aliyuncs.com
+:: du-app.cn-hangzhou.log.aliyuncs.com
 0.0.0.0 dualstack-logs.amap.com
 :: dualstack-logs.amap.com
 0.0.0.0 dxp.baidu.com
@@ -737,6 +739,14 @@
 :: engine.dcad01.com
 0.0.0.0 entry.baidu.com
 :: entry.baidu.com
+0.0.0.0 errlog.umeng.com
+:: errlog.umeng.com
+0.0.0.0 errlogos.umeng.com
+:: errlogos.umeng.com
+0.0.0.0 errnewlog.umeng.com
+:: errnewlog.umeng.com
+0.0.0.0 errnewlogos.umeng.com
+:: errnewlogos.umeng.com
 0.0.0.0 et-eus.w.inmobi.com
 :: et-eus.w.inmobi.com
 0.0.0.0 event.tradplusad.com
@@ -761,6 +771,8 @@
 :: firebaselogging-pa.googleapis.com
 0.0.0.0 flurry.com
 :: flurry.com
+0.0.0.0 fp-it.fengkongcloud.com
+:: fp-it.fengkongcloud.com
 0.0.0.0 frontend-perf-service.e.kuaishou.com
 :: frontend-perf-service.e.kuaishou.com
 0.0.0.0 fxgate.baidu.com
@@ -769,6 +781,8 @@
 :: g-adnet.hiaiabc.com
 0.0.0.0 g-staic.ganjingworld.com
 :: g-staic.ganjingworld.com
+0.0.0.0 g.cn.miaozhen.com
+:: g.cn.miaozhen.com
 0.0.0.0 g.dtv.cn.miaozhen.com
 :: g.dtv.cn.miaozhen.com
 0.0.0.0 g.fancyapi.com
@@ -815,8 +829,6 @@
 :: h.trace.qq.com
 0.0.0.0 h5.analytics.126.net
 :: h5.analytics.126.net
-0.0.0.0 h5.hpplay.com.cn
-:: h5.hpplay.com.cn
 0.0.0.0 hanlanad.com
 :: hanlanad.com
 0.0.0.0 hc-ssp.sm.cn
@@ -895,6 +907,8 @@
 :: img.adnyg.com.w.kunlungr.com
 0.0.0.0 img2.360buyimg.com
 :: img2.360buyimg.com
+0.0.0.0 imp-cmp.hismarttv.com
+:: imp-cmp.hismarttv.com
 0.0.0.0 impression-asia.chinaliftoff.io
 :: impression-asia.chinaliftoff.io
 0.0.0.0 impression-asia.liftoff.io
@@ -945,6 +959,8 @@
 :: launcher.smart-tv.cn
 0.0.0.0 launcherimg.smart-tv.cn
 :: launcherimg.smart-tv.cn
+0.0.0.0 lf-event-manager.oceanengine.com
+:: lf-event-manager.oceanengine.com
 0.0.0.0 lf3-ad-union-sdk.pglstatp-toutiao.com
 :: lf3-ad-union-sdk.pglstatp-toutiao.com
 0.0.0.0 lf6-ad-union-sdk.pglstatp-toutiao.com
@@ -963,6 +979,8 @@
 :: livemonitor.huan.tv
 0.0.0.0 lm10111.jtrincc.cn
 :: lm10111.jtrincc.cn
+0.0.0.0 loading-cmp.hismarttv.com
+:: loading-cmp.hismarttv.com
 0.0.0.0 log-api-mn.huxiu.com
 :: log-api-mn.huxiu.com
 0.0.0.0 log-api.huxiu.com
@@ -971,6 +989,8 @@
 :: log-api.pangolin-sdk-toutiao-b.com
 0.0.0.0 log-api.pangolin-sdk-toutiao.com
 :: log-api.pangolin-sdk-toutiao.com
+0.0.0.0 log-auth.zztfly.com
+:: log-auth.zztfly.com
 0.0.0.0 log-report.com
 :: log-report.com
 0.0.0.0 log-sdk.gifshow.com
@@ -1141,6 +1161,8 @@
 :: ms4.applvn.com
 0.0.0.0 msdk.voiceads.cn
 :: msdk.voiceads.cn
+0.0.0.0 msg-cmp.hismarttv.com
+:: msg-cmp.hismarttv.com
 0.0.0.0 mssdk.volces.com
 :: mssdk.volces.com
 0.0.0.0 mssdk.zijieapi.com
@@ -1213,8 +1235,6 @@
 :: p3-be-pack-sign.pglstatp-toutiao.com
 0.0.0.0 p3-lm.adkwai.com
 :: p3-lm.adkwai.com
-0.0.0.0 p3-tt.byteimg.com
-:: p3-tt.byteimg.com
 0.0.0.0 p4-be-pack-sign.pglstatp-toutiao.com
 :: p4-be-pack-sign.pglstatp-toutiao.com
 0.0.0.0 p5-be-pack-sign.pglstatp-toutiao.com
@@ -1229,6 +1249,8 @@
 :: pagead2.googlesyndication.com
 0.0.0.0 pangolin-sdk-toutiao-b.com
 :: pangolin-sdk-toutiao-b.com
+0.0.0.0 paster-cmp.hismarttv.com
+:: paster-cmp.hismarttv.com
 0.0.0.0 pay.sboot.cn
 :: pay.sboot.cn
 0.0.0.0 pcm-img.zhls.qq.com
@@ -1275,6 +1297,8 @@
 :: qqdata.ab.qq.com
 0.0.0.0 qzs.gdtimg.com
 :: qzs.gdtimg.com
+0.0.0.0 recmd-cmp.hismarttv.com
+:: recmd-cmp.hismarttv.com
 0.0.0.0 recommend-drcn.hms.dbankcloud.cn
 :: recommend-drcn.hms.dbankcloud.cn
 0.0.0.0 report.dxunion.cn
@@ -1295,6 +1319,8 @@
 :: res3.hubcloud.com.cn
 0.0.0.0 resolve.umeng.com
 :: resolve.umeng.com
+0.0.0.0 resource-cmp.hismarttv.com
+:: resource-cmp.hismarttv.com
 0.0.0.0 review.gdtimg.com
 :: review.gdtimg.com
 0.0.0.0 rlog.popin.cc
@@ -1405,6 +1431,10 @@
 :: sf16-static.i18n-pglstatp.com
 0.0.0.0 sf3-fe-tos.pglstatp-toutiao.com
 :: sf3-fe-tos.pglstatp-toutiao.com
+0.0.0.0 shihuo-new.log.shihuocdn.cn
+:: shihuo-new.log.shihuocdn.cn
+0.0.0.0 shihuo.log.shihuocdn.cn
+:: shihuo.log.shihuocdn.cn
 0.0.0.0 shouji.sogou.com
 :: shouji.sogou.com
 0.0.0.0 sigmob.com
@@ -1425,6 +1455,8 @@
 :: sngmta.qq.com
 0.0.0.0 snowflake.qq.com
 :: snowflake.qq.com
+0.0.0.0 ssapi.anythinktech.com
+:: ssapi.anythinktech.com
 0.0.0.0 ssp.cloooud.com
 :: ssp.cloooud.com
 0.0.0.0 stat.dongqiudi.com
@@ -1509,10 +1541,14 @@
 :: tj.video.qq.com
 0.0.0.0 tk.anythinktech.com
 :: tk.anythinktech.com
+0.0.0.0 tk.statisticslinks.com
+:: tk.statisticslinks.com
 0.0.0.0 tmead.y.qq.com
 :: tmead.y.qq.com
 0.0.0.0 tmeadcomm.y.qq.com
 :: tmeadcomm.y.qq.com
+0.0.0.0 tobapplog.ctobsnssdk.com
+:: tobapplog.ctobsnssdk.com
 0.0.0.0 toblog.ctobsnssdk.com
 :: toblog.ctobsnssdk.com
 0.0.0.0 tpc.googlesyndication-cn.com
@@ -1587,12 +1623,10 @@
 :: union-mlog.bigda.com
 0.0.0.0 union-record.oss-cn-zhangjiakou.aliyuncs.com
 :: union-record.oss-cn-zhangjiakou.aliyuncs.com
-0.0.0.0 union.baidu.cn
-:: union.baidu.cn
-0.0.0.0 union.baidu.com
-:: union.baidu.com
 0.0.0.0 unityads.unity3d.com
 :: unityads.unity3d.com
+0.0.0.0 upc.zztfly.com
+:: upc.zztfly.com
 0.0.0.0 update0.aiclk.com
 :: update0.aiclk.com
 0.0.0.0 us.l.qq.com
@@ -1615,6 +1649,8 @@
 :: v2-api-channel-launcher.hismarttv.com
 0.0.0.0 v2.gdt.qq.com
 :: v2.gdt.qq.com
+0.0.0.0 v2.reachmax.cn
+:: v2.reachmax.cn
 0.0.0.0 v2mi.gdt.qq.com
 :: v2mi.gdt.qq.com
 0.0.0.0 v3-ad.video.yximgs.com

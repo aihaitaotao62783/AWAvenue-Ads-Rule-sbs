@@ -21,6 +21,7 @@
 <br/>
 
 <p>
+  <a href="https://trendshift.io/repositories/221045?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-221045" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/trendshift/repositories/221045/daily?language=Adblock%20Filter%20List" alt="TG-Twilight/AWAvenue-Ads-Rule | Trendshift Daily" width="250" height="55"/></a>
   <a href="https://www.star-history.com/tg-twilight/awavenue-ads-rule">
     <img src="https://api.star-history.com/badge?repo=TG-Twilight/AWAvenue-Ads-Rule&theme=light" alt="Star History Rank" width="195" height="55">
   </a>
@@ -177,9 +178,9 @@
 
 <div align="center">
 
-<img src="https://count.getloli.com/get/@TG-Twiligh?theme=booru-helltaker&darkmode=0" alt="Profile Views" width="520">
+<img src="https://count.awavenue.top/get/@TG-Twilight?theme=booru-helltaker&darkmode=0" alt="Profile Views" width="520">
 
-<sub>访问统计自 2024 年 6 月起 · 偶尔(其实是经常)会寄</sub>
+<sub>访问统计自 2024 年 6 月起 · 现已自托管，不会再寄了</sub>
 
 <br/>
 
